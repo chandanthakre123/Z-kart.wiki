@@ -1,0 +1,1 @@
+Make a type a zepto app 
